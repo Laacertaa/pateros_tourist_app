@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "663505232319",
+    "project_id": "pateros-tourist-app",
+    "storage_bucket": "pateros-tourist-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:663505232319:android:9ba69555488e9cbe5f410a",
+        "android_client_info": {
+          "package_name": "com.example.pateros_tourist_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDQ81EjY5h_DBRPNFSexjOeeSth_kSZHCM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
